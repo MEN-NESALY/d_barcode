@@ -1,0 +1,13 @@
+ArabicScanner/
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+├── app/
+│   ├── build.gradle.kts
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       └── java/com/example/arabicscanner/
+│           └── MainActivity.kt
+├── build.gradle.kts
+├── settings.gradle.kts
+└── gradle.properties
